@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "hidden_target",
+    "hidden_target_ordered",
+    "profile_ratio",
+    "profile_values",
+    "profile_feasible",
+    "return_formula"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
